@@ -4,6 +4,7 @@ import { motion } from "framer-motion"
 import {
   Smartphone,
   Server,
+  Database,
   Brain,
   Cloud,
   GitBranch,
@@ -27,6 +28,7 @@ import {
   SiDjango,
   SiMongodb,
   SiMysql,
+  SiPostgresql,
   SiJsonwebtokens,
   SiOpenai,
   SiClaude,
@@ -45,6 +47,7 @@ import {
   SiChartdotjs,
 } from "react-icons/si"
 import { FaAws } from "react-icons/fa"
+import { VscAzure } from "react-icons/vsc"
 import { IoNavigate, IoNotifications, IoShieldCheckmark, IoScan, IoLayers } from "react-icons/io5"
 import { MdApi, MdSearch } from "react-icons/md"
 import type { IconType } from "react-icons"
@@ -95,7 +98,7 @@ const skillCategories: SkillCategory[] = [
     ],
   },
   {
-    title: "Backend & Databases",
+    title: "Backend",
     icon: Server,
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#339933" },
@@ -107,8 +110,16 @@ const skillCategories: SkillCategory[] = [
       { name: "REST APIs", icon: MdApi, color: "#00D9FF" },
       { name: "JWT & RBAC", icon: SiJsonwebtokens, color: "#FB015B" },
       { name: "OAuth 2.0", icon: IoShieldCheckmark, color: "#4285F4" },
+    ],
+  },
+  {
+    title: "Databases",
+    icon: Database,
+    skills: [
+      { name: "PostgreSQL", icon: SiPostgresql, color: "#4169E1" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "MySQL", icon: SiMysql, color: "#4479A1" },
+      { name: "Firebase", icon: SiFirebase, color: "#FFCA28" },
     ],
   },
   {
@@ -141,6 +152,7 @@ const skillCategories: SkillCategory[] = [
       { name: "Docker", icon: SiDocker, color: "#2496ED" },
       { name: "AWS", icon: FaAws, color: "#FF9900" },
       { name: "Google Cloud", icon: SiGooglecloud, color: "#4285F4" },
+      { name: "Azure", icon: VscAzure, color: "#0078D4" },
       { name: "Linux", icon: SiLinux, color: "#FCC624" },
       { name: "Nginx", icon: SiNginx, color: "#009639" },
       { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
