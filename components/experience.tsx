@@ -30,36 +30,40 @@ interface ExperienceItem {
   company: string
   companyUrl?: string
   logo?: string
+  logoBg?: string
   description: string
   technologies: string[]
 }
 
 const experiences: ExperienceItem[] = [
   {
-    period: "Feb 2026 — Present",
-    title: "Assoc. Full Stack Developer",
+    period: "Jan 2026 — Present",
+    title: "Full Stack Developer",
     company: "Proxima AI",
-    logo: "/proxima.jpeg",
+    logo: "/logos-proxima.jpg",
+    logoBg: "#FFFFFF",
     description:
-      "Architected and developed a comprehensive mobile application from scratch, enabling seamless employee attendance tracking. Designed and implemented robust RESTful APIs utilizing Node.js and Express.js, while using a MySQL database for the secure storage and management of all employee records and attendance data. Demonstrated full-stack capability by also developing the CMI web application, where I overhauled the UI/UX and built a fully functional administrative dashboard. Integrated Chart.js to incorporate dynamic, interactive data visualizations for advanced analytics.",
-    technologies: ["React Native", "Node.js", "Express.js", "MySQL", "Chart.js"],
+      "Worked on and published an Urdu Text-to-Speech app on Google Play, across both the app and the backend: OCR text extraction, audio generation, and word highlighting that stays in sync with the audio. Fixed a production crash during audio playback. Developed a trading and learning (LMS) platform with Next.js and NestJS, including TokenPocket wallet payments. Built an employee attendance app with React Native, Node.js/Express and MySQL, and an admin dashboard with Chart.js. Containerized services with Docker and deployed them on AWS and Linux/Nginx with GitHub Actions CI/CD.",
+    technologies: ["React Native", "Next.js", "NestJS", "Node.js", "MySQL", "OCR", "Docker", "AWS", "GitHub Actions"],
   },
   {
-    period: "Jul 2025 — Nov 2025",
-    title: "Front-End Developer (Intern)",
+    period: "Apr 2025 — Nov 2025",
+    title: "Frontend Developer (Intern)",
     company: "Fortify",
-    logo: "/fortify.jpeg",
+    logo: "/logos-fortify.jpg",
+    logoBg: "#FFFFFF",
     description:
-      "Developed and optimized mobile application UI screens, ensuring a seamless and user-friendly experience. Identified and resolved application errors and bugs, improving overall stability and performance. Integrated Google Ads API via OAuth2.0 for automated ad account access, campaign management, and token lifecycle handling. Implemented secure access token exchange, webhook subscriptions, and token storage logic for seamless ad performance data retrieval.",
-    technologies: ["React Native", "Google Ads API", "OAuth2.0", "Webhooks"],
+      "Integrated the Google Ads API with OAuth 2.0 for ad account access and campaign management, including token exchange, token refresh and webhook subscriptions. Built Node.js/Express REST APIs with JWT authentication and role-based access control. Developed mobile UI screens and fixed bugs to improve app stability.",
+    technologies: ["React Native", "Node.js", "Express.js", "Google Ads API", "OAuth 2.0", "Webhooks", "JWT"],
   },
   {
     period: "Jun 2024 — Dec 2024",
     title: "React Native Developer (Intern)",
     company: "360XpertSolutions",
-    logo: "/360xpert.jpeg",
+    logo: "/logos-360xpert.jpg",
+    logoBg: "#181816",
     description:
-      "Reviewed and debugged the complete codebase for Deen App (1M+ users), resolving critical bugs to enhance performance and stability. Designed and developed an intuitive UI for E-Invoice, ensuring a seamless user experience aligned with modern design standards. Optimized app functionality and ensured cross-platform compatibility for mobile applications on iOS and Android.",
+      "Debugged and stabilized Deen App, a React Native app with 1M+ users: built the home screen, fixed UI issues across devices and upgraded it to the latest React Native version. Built the E-Invoice app screens and invoice generation flow for iOS and Android.",
     technologies: ["React Native", "Firebase", "Redux", "React Navigation"],
   },
 ]
@@ -93,37 +97,39 @@ export function Experience() {
           >
             <div className="text-sm text-muted-foreground">{exp.period}</div>
             <div className="space-y-3">
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-                <h3 className="text-foreground font-medium flex flex-wrap items-center gap-x-2 gap-y-1">
-                  <span className="text-base sm:text-lg">{exp.title}</span>
-                  <span className="text-muted-foreground mx-1 hidden sm:inline">•</span>
-                  <span className="flex items-center gap-3 w-full sm:w-auto mt-2 sm:mt-0">
-                    {exp.companyUrl ? (
-                      <a
-                        href={exp.companyUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-primary hover:underline inline-flex items-center gap-1 text-base sm:text-lg font-semibold"
-                      >
-                        {exp.company}
-                        <ExternalLink className="w-4 h-4 text-muted-foreground" />
-                      </a>
-                    ) : (
-                      <span className="text-primary text-base sm:text-lg font-semibold">{exp.company}</span>
-                    )}
-                    {exp.logo && (
-                      <span
-                        className={`relative rounded-xl overflow-hidden shrink-0 block ${
-                          exp.company.includes('Proxima')
-                            ? 'w-24 h-24 sm:w-28 sm:h-28'
-                            : 'w-24 h-16 sm:w-28 sm:h-16'
-                        }`}
-                      >
-                        <Image src={exp.logo} alt={`${exp.company} logo`} fill className="object-contain" />
-                      </span>
-                    )}
+              <div className="flex items-center gap-4">
+                {exp.logo && (
+                  <span
+                    className="relative shrink-0 w-28 h-12 rounded-lg overflow-hidden border border-border"
+                    style={{ backgroundColor: exp.logoBg ?? "#FFFFFF" }}
+                  >
+                    <Image
+                      src={exp.logo}
+                      alt={`${exp.company} logo`}
+                      fill
+                      sizes="112px"
+                      className="object-contain p-1"
+                    />
                   </span>
-                </h3>
+                )}
+                <div className="min-w-0">
+                  <h3 className="text-foreground font-medium text-base sm:text-lg leading-snug">
+                    {exp.title}
+                  </h3>
+                  {exp.companyUrl ? (
+                    <a
+                      href={exp.companyUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-primary hover:underline inline-flex items-center gap-1 text-sm sm:text-base font-semibold"
+                    >
+                      {exp.company}
+                      <ExternalLink className="w-4 h-4 text-muted-foreground" />
+                    </a>
+                  ) : (
+                    <p className="text-primary text-sm sm:text-base font-semibold">{exp.company}</p>
+                  )}
+                </div>
               </div>
               <p className="text-muted-foreground text-sm leading-relaxed">
                 {exp.description}

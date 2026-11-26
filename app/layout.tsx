@@ -8,9 +8,25 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Ashhad Ahmed Siddiqi | React Native Developer',
-  description: 'React Native Developer with hands-on experience in building modern, responsive, and high-performance mobile applications.',
-  generator: 'v0.app',
+  metadataBase: new URL('https://iamashhad.vercel.app'),
+  title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer',
+  description: 'Full Stack Software Engineer building web and mobile apps with React, Next.js, React Native, Node.js and NestJS, with AI integrations and Docker/CI-CD deployments.',
+  keywords: ['Ashhad Ahmed Siddiqi', 'Full Stack Developer', 'Software Engineer', 'React Native', 'Next.js', 'NestJS', 'Karachi'],
+  authors: [{ name: 'Ashhad Ahmed Siddiqi' }],
+  openGraph: {
+    title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer',
+    description: 'Web, mobile and AI projects, experience and CV.',
+    url: 'https://iamashhad.vercel.app',
+    siteName: 'Ashhad Ahmed Siddiqi',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Ashhad Ahmed Siddiqi, Full Stack Software Engineer' }],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer',
+    description: 'Web, mobile and AI projects, experience and CV.',
+    images: ['/og-image.jpg'],
+  },
   icons: {
     icon: '/apple-icon.png',
     apple: '/apple-icon.png',

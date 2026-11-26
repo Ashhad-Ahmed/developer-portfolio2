@@ -3,69 +3,51 @@
 import { motion } from "framer-motion"
 import {
   Smartphone,
-  Users,
-  Palette,
+  Server,
+  Brain,
+  Cloud,
   GitBranch,
-  Database,
   Code2,
   type LucideIcon,
 } from "lucide-react"
 
-// Import colorful brand icons
 import {
   SiReact,
+  SiNextdotjs,
+  SiTypescript,
   SiJavascript,
-  SiHtml5,
-  SiCss,
-  SiBootstrap,
   SiTailwindcss,
-  SiFirebase,
   SiRedux,
-  SiGit,
-  SiGithub,
-  SiMysql,
-  SiMongodb,
+  SiFirebase,
   SiNodedotjs,
   SiExpress,
+  SiNestjs,
+  SiPython,
+  SiFastapi,
+  SiDjango,
+  SiMongodb,
+  SiMysql,
+  SiJsonwebtokens,
+  SiOpenai,
+  SiClaude,
+  SiGooglegemini,
+  SiLangchain,
+  SiDocker,
+  SiGooglecloud,
+  SiLinux,
+  SiNginx,
+  SiGithubactions,
+  SiVercel,
+  SiGit,
+  SiGithub,
   SiPostman,
-  SiGoogle,
+  SiHostinger,
   SiChartdotjs,
-  SiAndroidstudio,
-  SiXcode,
 } from "react-icons/si"
-import {
-  IoNavigate,
-  IoNotifications,
-  IoChatbubbles,
-  IoShieldCheckmark,
-  IoGitBranch,
-  IoTime,
-  IoBulb,
-  IoFlag,
-  IoChatbox,
-  IoBug,
-} from "react-icons/io5"
-import {
-  MdDevices,
-  MdApi,
-} from "react-icons/md"
-import { BiCodeBlock } from "react-icons/bi"
-import { VscCode } from "react-icons/vsc"
-import { GiBearFace } from "react-icons/gi"
+import { FaAws } from "react-icons/fa"
+import { IoNavigate, IoNotifications, IoShieldCheckmark, IoScan, IoLayers } from "react-icons/io5"
+import { MdApi, MdSearch } from "react-icons/md"
 import type { IconType } from "react-icons"
-import Image from "next/image"
-
-// Custom Zustand Icon Component
-const ZustandIcon: IconType = ({ className, style }) => (
-  <Image
-    src="/zustand-icon.svg"
-    alt="Zustand"
-    width={16}
-    height={16}
-    className={className}
-    style={style}
-  />
-)
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -100,76 +82,79 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Mobile Development",
-    icon: Smartphone,
-    skills: [
-      { name: "React Native", icon: SiReact, color: "#61DAFB" },
-      { name: "React Navigation", icon: IoNavigate, color: "#61DAFB" },
-      { name: "Push Notifications", icon: IoNotifications, color: "#FF6B6B" },
-      { name: "Firebase Chat", icon: IoChatbubbles, color: "#FFCA28" },
-    ],
-  },
-  {
-    title: "Languages & Frontend",
+    title: "Frontend",
     icon: Code2,
     skills: [
-      { name: "JavaScript (ES6+)", icon: SiJavascript, color: "#F7DF1E" },
       { name: "React.js", icon: SiReact, color: "#61DAFB" },
-      { name: "HTML", icon: SiHtml5, color: "#E34F26" },
-      { name: "CSS", icon: SiCss, color: "#1572B6" },
-      { name: "Bootstrap", icon: SiBootstrap, color: "#7952B3" },
+      { name: "Next.js", icon: SiNextdotjs, color: "#FFFFFF" },
+      { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
+      { name: "JavaScript (ES6+)", icon: SiJavascript, color: "#F7DF1E" },
+      { name: "Redux Toolkit", icon: SiRedux, color: "#764ABC" },
       { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
       { name: "Chart.js", icon: SiChartdotjs, color: "#FF6384" },
     ],
   },
   {
-    title: "Backend & APIs",
-    icon: Database,
+    title: "Backend & Databases",
+    icon: Server,
     skills: [
       { name: "Node.js", icon: SiNodedotjs, color: "#339933" },
       { name: "Express.js", icon: SiExpress, color: "#FFFFFF" },
+      { name: "NestJS", icon: SiNestjs, color: "#E0234E" },
+      { name: "Python", icon: SiPython, color: "#3776AB" },
+      { name: "FastAPI", icon: SiFastapi, color: "#009688" },
+      { name: "Django", icon: SiDjango, color: "#44B78B" },
+      { name: "REST APIs", icon: MdApi, color: "#00D9FF" },
+      { name: "JWT & RBAC", icon: SiJsonwebtokens, color: "#FB015B" },
+      { name: "OAuth 2.0", icon: IoShieldCheckmark, color: "#4285F4" },
       { name: "MongoDB", icon: SiMongodb, color: "#47A248" },
       { name: "MySQL", icon: SiMysql, color: "#4479A1" },
-      { name: "Firebase", icon: SiFirebase, color: "#FFCA28" },
-      { name: "Google Authentication", icon: IoShieldCheckmark, color: "#4285F4" },
-      { name: "REST API Integration", icon: MdApi, color: "#00D9FF" },
-      { name: "Redux Toolkit", icon: SiRedux, color: "#764ABC" },
     ],
   },
   {
-    title: "State Management",
-    icon: Palette,
+    title: "Mobile",
+    icon: Smartphone,
     skills: [
-      { name: "React Hooks", icon: SiReact, color: "#61DAFB" },
-      { name: "Redux Toolkit", icon: SiRedux, color: "#764ABC" },
-      { name: "Zustand", icon: ZustandIcon, color: "#443E38" },
-      { name: "useState", icon: BiCodeBlock, color: "#61DAFB" },
-      { name: "Context API", icon: SiReact, color: "#61DAFB" },
+      { name: "React Native", icon: SiReact, color: "#61DAFB" },
+      { name: "React Navigation", icon: IoNavigate, color: "#61DAFB" },
+      { name: "Firebase", icon: SiFirebase, color: "#FFCA28" },
+      { name: "Push Notifications", icon: IoNotifications, color: "#FF6B6B" },
+      { name: "Play Store Publishing", icon: IoLayers, color: "#3DDC84" },
     ],
   },
   {
-    title: "Tools & Version Control",
+    title: "AI Integrations",
+    icon: Brain,
+    skills: [
+      { name: "OpenAI", icon: SiOpenai, color: "#FFFFFF" },
+      { name: "Claude", icon: SiClaude, color: "#D97757" },
+      { name: "Gemini", icon: SiGooglegemini, color: "#8E75B2" },
+      { name: "LangChain", icon: SiLangchain, color: "#2EBD85" },
+      { name: "RAG & Vector Search", icon: MdSearch, color: "#00D9FF" },
+      { name: "OCR Pipelines", icon: IoScan, color: "#FFD93D" },
+    ],
+  },
+  {
+    title: "Cloud & DevOps",
+    icon: Cloud,
+    skills: [
+      { name: "Docker", icon: SiDocker, color: "#2496ED" },
+      { name: "AWS", icon: FaAws, color: "#FF9900" },
+      { name: "Google Cloud", icon: SiGooglecloud, color: "#4285F4" },
+      { name: "Linux", icon: SiLinux, color: "#FCC624" },
+      { name: "Nginx", icon: SiNginx, color: "#009639" },
+      { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
+      { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
+    ],
+  },
+  {
+    title: "Tools",
     icon: GitBranch,
     skills: [
       { name: "Git", icon: SiGit, color: "#F05032" },
       { name: "GitHub", icon: SiGithub, color: "#FFFFFF" },
-      { name: "VS Code", icon: VscCode, color: "#007ACC" },
-      { name: "Android Studio", icon: SiAndroidstudio, color: "#3DDC84" },
-      { name: "Xcode", icon: SiXcode, color: "#157EFB" },
       { name: "Postman", icon: SiPostman, color: "#FF6C37" },
-      { name: "Google Workspace", icon: SiGoogle, color: "#4285F4" },
-      { name: "Responsive Design", icon: MdDevices, color: "#00C853" },
-    ],
-  },
-  {
-    title: "Soft Skills",
-    icon: Users,
-    skills: [
-      { name: "Time Management", icon: IoTime, color: "#FF6B6B" },
-      { name: "Problem-Solving", icon: IoBulb, color: "#FFD93D" },
-      { name: "Agile Workflow", icon: IoFlag, color: "#6BCF7F" },
-      { name: "Communication", icon: IoChatbox, color: "#4ECDC4" },
-      { name: "Testing & Debugging", icon: IoBug, color: "#FF6B6B" },
+      { name: "Hostinger", icon: SiHostinger, color: "#673DE6" },
     ],
   },
 ]

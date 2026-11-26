@@ -35,17 +35,12 @@ const educations: EducationItem[] = [
     degree: "BS - Computer Science",
     institution: "University of Karachi (DCS - UBIT)",
     description:
-      "Currently pursuing a Bachelor's degree in Computer Science with focus on software development, algorithms, and mobile computing.",
+      "Gold Medalist. Winner of the AI Poster Competition at University of Karachi (2025) and runner-up at the AI Hackathon, Developer's Day (2026).",
   },
   {
     period: "2020 — 2022",
-    degree: "Higher Secondary School Certificate",
+    degree: "Intermediate",
     institution: "Govt National College",
-  },
-  {
-    period: "2018 — 2020",
-    degree: "Secondary School Certificate",
-    institution: "White House Grammar School",
   },
 ]
 

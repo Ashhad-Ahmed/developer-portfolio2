@@ -10,6 +10,7 @@ const navItems = [
   { name: "Experience", href: "#experience" },
   { name: "Education", href: "#education" },
   { name: "Projects", href: "#projects" },
+  { name: "Contact", href: "#contact" },
 ]
 
 export function Navigation() {
@@ -56,7 +57,7 @@ export function Navigation() {
     >
       <div className="max-w-6xl mx-auto px-6 py-5 flex items-center justify-between">
         <motion.a
-          href="#"
+          href="/"
           className="text-lg font-bold text-foreground hover:text-primary transition-colors"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}

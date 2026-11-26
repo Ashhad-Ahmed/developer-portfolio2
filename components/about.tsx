@@ -44,30 +44,28 @@ export function About() {
         viewport={{ once: true }}
       >
         <motion.p variants={itemVariants}>
-          I&apos;m a Full Stack Developer specializing in React Native, with a strong focus on building scalable mobile applications and modern web interfaces.
+          I&apos;m a{" "}
+          <span className="text-foreground font-medium">Full Stack Software Engineer</span>, currently working as a Full Stack Developer at{" "}
+          <span className="text-foreground font-medium">Proxima AI</span>. I&apos;m also a BS Computer Science student at the University of Karachi (UBIT), where I&apos;m a Gold Medalist.
         </motion.p>
         <motion.p variants={itemVariants}>
-          I enjoy crafting pixel-perfect UI components, optimizing performance, and delivering seamless experiences across mobile and web platforms. My daily toolkit includes{" "}
-          <span className="text-foreground font-medium">React Native</span>,{" "}
-          <span className="text-foreground font-medium">React.js</span>,{" "}
-          <span className="text-foreground font-medium">Hooks</span>,{" "}
-          <span className="text-foreground font-medium">Redux</span>, and clean component-driven architecture.
+          I work across the whole product: interfaces in{" "}
+          <span className="text-foreground font-medium">React</span>,{" "}
+          <span className="text-foreground font-medium">Next.js</span> and{" "}
+          <span className="text-foreground font-medium">React Native</span>, APIs in{" "}
+          <span className="text-foreground font-medium">Node.js</span>,{" "}
+          <span className="text-foreground font-medium">NestJS</span> and{" "}
+          <span className="text-foreground font-medium">FastAPI</span>, and deployments with{" "}
+          <span className="text-foreground font-medium">Docker</span>, Nginx and GitHub Actions.
         </motion.p>
         <motion.p variants={itemVariants}>
-          From integrating{" "}
-          <span className="text-foreground font-medium">REST APIs</span> and{" "}
-          <span className="text-foreground font-medium">Firebase</span> to designing responsive layouts, I aim to build products that are fast, reliable, and user-centric whether they live on a smartphone or in the browser.
-        </motion.p>
-        <motion.p variants={itemVariants}>
-          Adaptable to agile environments and collaborative teams, I&apos;m
-          passionate about staying current with the latest mobile development
-          trends and continuously improving my skills.
+          Lately most of my work involves AI: OCR pipelines, text-to-speech, RAG and LLM integrations. I enjoy the hard parts of shipping, like tracking down a crash that only happens in production.
         </motion.p>
 
         <motion.div variants={itemVariants} className="pt-4">
           <motion.a
             href="/resume.pdf"
-            download="Ashhad_Ahmed_Resume.pdf"
+            download="Ashhad_Ahmed_Siddiqi_CV.pdf"
             className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-lg font-semibold hover:bg-primary/90 transition-colors"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
