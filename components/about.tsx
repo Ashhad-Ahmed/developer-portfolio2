@@ -57,9 +57,8 @@ export function About() {
           <span className="text-foreground font-medium">NestJS</span> and{" "}
           <span className="text-foreground font-medium">FastAPI</span>, and deployments with{" "}
           <span className="text-foreground font-medium">Docker</span> on{" "}
-          <span className="text-foreground font-medium">AWS</span>,{" "}
-          <span className="text-foreground font-medium">GCP</span> and{" "}
-          <span className="text-foreground font-medium">Azure</span>, using Nginx and GitHub Actions.
+          <span className="text-foreground font-medium">AWS</span> and{" "}
+          <span className="text-foreground font-medium">GCP</span>, using Nginx and GitHub Actions.
         </motion.p>
         <motion.p variants={itemVariants}>
           Lately most of my work involves AI: OCR pipelines, text-to-speech, RAG and LLM integrations. I enjoy the hard parts of shipping, like tracking down a crash that only happens in production.

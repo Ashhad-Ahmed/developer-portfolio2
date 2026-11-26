@@ -47,7 +47,6 @@ import {
   SiChartdotjs,
 } from "react-icons/si"
 import { FaAws } from "react-icons/fa"
-import { VscAzure } from "react-icons/vsc"
 import { IoNavigate, IoNotifications, IoShieldCheckmark, IoScan, IoLayers } from "react-icons/io5"
 import { MdApi, MdSearch } from "react-icons/md"
 import type { IconType } from "react-icons"
@@ -152,7 +151,6 @@ const skillCategories: SkillCategory[] = [
       { name: "Docker", icon: SiDocker, color: "#2496ED" },
       { name: "AWS", icon: FaAws, color: "#FF9900" },
       { name: "Google Cloud", icon: SiGooglecloud, color: "#4285F4" },
-      { name: "Azure", icon: VscAzure, color: "#0078D4" },
       { name: "Linux", icon: SiLinux, color: "#FCC624" },
       { name: "Nginx", icon: SiNginx, color: "#009639" },
       { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
