@@ -87,30 +87,6 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    title: "Production Support",
-    icon: LifeBuoy,
-    skills: [
-      { name: "Application Troubleshooting", icon: MdBugReport, color: "#FF6B6B" },
-      { name: "Log Analysis", icon: MdManageSearch, color: "#00D9FF" },
-      { name: "Root-Cause Analysis", icon: TbTargetArrow, color: "#FFD93D" },
-      { name: "API Debugging (Postman)", icon: SiPostman, color: "#FF6C37" },
-      { name: "SQL Queries & JOINs", icon: TbSql, color: "#4479A1" },
-      { name: "Production Deployments", icon: MdRocketLaunch, color: "#28C840" },
-    ],
-  },
-  {
-    title: "Linux & Networking",
-    icon: Terminal,
-    skills: [
-      { name: "Linux CLI (logs, processes, services)", icon: TbTerminal2, color: "#FCC624" },
-      { name: "Nginx", icon: SiNginx, color: "#009639" },
-      { name: "HTTP / HTTPS", icon: MdHttp, color: "#9FC9FF" },
-      { name: "DNS", icon: MdDns, color: "#00D9FF" },
-      { name: "Ports", icon: MdLan, color: "#A78BFA" },
-      { name: "HTTP Status Codes", icon: TbStatusChange, color: "#FB923C" },
-    ],
-  },
-  {
     title: "Frontend",
     icon: Code2,
     skills: [
@@ -149,6 +125,43 @@ const skillCategories: SkillCategory[] = [
     ],
   },
   {
+    title: "Production Support",
+    icon: LifeBuoy,
+    skills: [
+      { name: "Application Troubleshooting", icon: MdBugReport, color: "#FF6B6B" },
+      { name: "Log Analysis", icon: MdManageSearch, color: "#00D9FF" },
+      { name: "Root-Cause Analysis", icon: TbTargetArrow, color: "#FFD93D" },
+      { name: "API Debugging (Postman)", icon: SiPostman, color: "#FF6C37" },
+      { name: "SQL Queries & JOINs", icon: TbSql, color: "#4479A1" },
+      { name: "Production Deployments", icon: MdRocketLaunch, color: "#28C840" },
+    ],
+  },
+  {
+    title: "Linux & Networking",
+    icon: Terminal,
+    skills: [
+      { name: "Linux CLI (logs, processes, services)", icon: TbTerminal2, color: "#FCC624" },
+      { name: "Nginx", icon: SiNginx, color: "#009639" },
+      { name: "HTTP / HTTPS", icon: MdHttp, color: "#9FC9FF" },
+      { name: "DNS", icon: MdDns, color: "#00D9FF" },
+      { name: "Ports", icon: MdLan, color: "#A78BFA" },
+      { name: "HTTP Status Codes", icon: TbStatusChange, color: "#FB923C" },
+    ],
+  },
+  {
+    title: "Cloud & DevOps",
+    icon: Cloud,
+    skills: [
+      { name: "Docker", icon: SiDocker, color: "#2496ED" },
+      { name: "AWS", icon: FaAws, color: "#FF9900" },
+      { name: "Google Cloud", icon: SiGooglecloud, color: "#4285F4" },
+      { name: "Linux", icon: SiLinux, color: "#FCC624" },
+      { name: "Nginx", icon: SiNginx, color: "#009639" },
+      { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
+      { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
+    ],
+  },
+  {
     title: "Mobile",
     icon: Smartphone,
     skills: [
@@ -169,19 +182,6 @@ const skillCategories: SkillCategory[] = [
       { name: "LangChain", icon: SiLangchain, color: "#2EBD85" },
       { name: "RAG & Vector Search", icon: MdSearch, color: "#00D9FF" },
       { name: "OCR Pipelines", icon: IoScan, color: "#FFD93D" },
-    ],
-  },
-  {
-    title: "Cloud & DevOps",
-    icon: Cloud,
-    skills: [
-      { name: "Docker", icon: SiDocker, color: "#2496ED" },
-      { name: "AWS", icon: FaAws, color: "#FF9900" },
-      { name: "Google Cloud", icon: SiGooglecloud, color: "#4285F4" },
-      { name: "Linux", icon: SiLinux, color: "#FCC624" },
-      { name: "Nginx", icon: SiNginx, color: "#009639" },
-      { name: "GitHub Actions", icon: SiGithubactions, color: "#2088FF" },
-      { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
     ],
   },
   {
