@@ -33,7 +33,7 @@ export function Footer() {
             <p className="text-sm uppercase tracking-widest text-primary">Contact</p>
             <h2 className="text-3xl md:text-5xl font-bold text-foreground">Let&apos;s work together</h2>
             <p className="text-muted-foreground text-lg">
-              I&apos;m open to full stack, mobile and AI engineering roles. The quickest way to reach me is email.
+              I&apos;m open to full stack, application support / production operations, mobile and AI engineering roles. The quickest way to reach me is email.
             </p>
             <p className="inline-flex items-center gap-2 text-sm text-muted-foreground">
               <MapPin className="w-4 h-4 text-primary" />

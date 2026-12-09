@@ -4,6 +4,8 @@ import { motion } from "framer-motion"
 import {
   Smartphone,
   Server,
+  LifeBuoy,
+  Terminal,
   Database,
   Brain,
   Cloud,
@@ -48,7 +50,8 @@ import {
 } from "react-icons/si"
 import { FaAws } from "react-icons/fa"
 import { IoNavigate, IoNotifications, IoShieldCheckmark, IoScan, IoLayers } from "react-icons/io5"
-import { MdApi, MdSearch } from "react-icons/md"
+import { MdApi, MdSearch, MdBugReport, MdManageSearch, MdRocketLaunch, MdHttp, MdDns, MdLan } from "react-icons/md"
+import { TbTargetArrow, TbSql, TbTerminal2, TbStatusChange } from "react-icons/tb"
 import type { IconType } from "react-icons"
 
 const containerVariants = {
@@ -83,6 +86,30 @@ interface SkillCategory {
 }
 
 const skillCategories: SkillCategory[] = [
+  {
+    title: "Production Support",
+    icon: LifeBuoy,
+    skills: [
+      { name: "Application Troubleshooting", icon: MdBugReport, color: "#FF6B6B" },
+      { name: "Log Analysis", icon: MdManageSearch, color: "#00D9FF" },
+      { name: "Root-Cause Analysis", icon: TbTargetArrow, color: "#FFD93D" },
+      { name: "API Debugging (Postman)", icon: SiPostman, color: "#FF6C37" },
+      { name: "SQL Queries & JOINs", icon: TbSql, color: "#4479A1" },
+      { name: "Production Deployments", icon: MdRocketLaunch, color: "#28C840" },
+    ],
+  },
+  {
+    title: "Linux & Networking",
+    icon: Terminal,
+    skills: [
+      { name: "Linux CLI (logs, processes, services)", icon: TbTerminal2, color: "#FCC624" },
+      { name: "Nginx", icon: SiNginx, color: "#009639" },
+      { name: "HTTP / HTTPS", icon: MdHttp, color: "#9FC9FF" },
+      { name: "DNS", icon: MdDns, color: "#00D9FF" },
+      { name: "Ports", icon: MdLan, color: "#A78BFA" },
+      { name: "HTTP Status Codes", icon: TbStatusChange, color: "#FB923C" },
+    ],
+  },
   {
     title: "Frontend",
     icon: Code2,

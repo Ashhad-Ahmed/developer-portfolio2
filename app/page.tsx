@@ -2,6 +2,7 @@ import { Navigation } from "@/components/navigation"
 import { Hero } from "@/components/hero"
 import { About } from "@/components/about"
 import { Skills } from "@/components/skills"
+import { Operations } from "@/components/operations"
 import { Experience } from "@/components/experience"
 import { Education } from "@/components/education"
 import { Projects } from "@/components/projects"
@@ -18,6 +19,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-6 lg:px-8">
           <About />
           <Skills />
+          <Operations />
           <Experience />
           <Education />
           <Projects />

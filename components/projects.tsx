@@ -71,7 +71,7 @@ const projects: Project[] = [
     title: "Trading & Learning Platform (LMS)",
     summary: "Trading and learning platform with Next.js, NestJS and TokenPocket wallet payments.",
     description:
-      "A trading and learning management platform with a Next.js frontend and a NestJS backend. I worked across both sides: building the web app screens, developing the REST APIs, and integrating TokenPocket wallet payments.",
+      "A trading and learning management platform with a Next.js frontend and a NestJS backend. I worked across both sides: building the web app screens, developing the REST APIs, integrating TokenPocket wallet payments, and containerizing and deploying the services with Docker and GitHub Actions.",
     image: "/tradingLms/1.jpg",
     technologies: ["Next.js", "NestJS", "TypeScript", "REST APIs", "TokenPocket Wallet", "Docker", "GitHub Actions"],
     platform: "Web",
@@ -149,7 +149,7 @@ const projects: Project[] = [
   },
   {
     title: "Stock Management System",
-    summary: "Inventory web app with admin and user roles and real-time stock levels.",
+    summary: "Inventory app with real-time stock updates on every sale and purchase, low-stock alerts and role-based access.",
     description:
       "I developed a Stock Management web application using React, designed for company-level usage to manage and monitor product inventory efficiently. The system handled stock entry, product availability tracking, and inventory updates through a centralized database. The application supported role-based access control, with separate Admin and User roles. Admin users could manage products, update stock quantities, and add new inventory, while users could search products and view remaining stock levels in real time. To improve efficiency, the system automated inventory handling workflows and incorporated AI-assisted logic to support stock monitoring and decision-making, reducing manual effort in tracking product availability. This project strengthened my understanding of React-based web applications, database-driven systems, role-based authentication, and inventory automation concepts.",
     image: "/stockManagement/1.png",

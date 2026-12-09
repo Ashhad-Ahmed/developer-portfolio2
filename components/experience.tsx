@@ -43,8 +43,8 @@ const experiences: ExperienceItem[] = [
     logo: "/logos-proxima.jpg",
     logoBg: "#FFFFFF",
     description:
-      "Worked on and published an Urdu Text-to-Speech app on Google Play, across both the app and the backend: OCR text extraction, audio generation, and word highlighting that stays in sync with the audio. Fixed a production crash during audio playback. Developed a trading and learning (LMS) platform with Next.js and NestJS, including TokenPocket wallet payments. Built an employee attendance app with React Native, Node.js/Express and MySQL, and an admin dashboard with Chart.js. Containerized services with Docker and deployed them on AWS and Linux/Nginx with GitHub Actions CI/CD.",
-    technologies: ["React Native", "Next.js", "NestJS", "Node.js", "MySQL", "OCR", "Docker", "AWS", "GitHub Actions"],
+      "Containerize Next.js and NestJS applications with Docker and deploy them on Linux servers behind Nginx, with GitHub Actions CI/CD on every push, on AWS and GCP. Troubleshoot live issues by checking server and container logs, API responses and database records, then fixing the root cause. Worked on and published an Urdu Text-to-Speech app on Google Play across the app and the backend (OCR, audio generation, synced word highlighting), and fixed a production crash during audio playback. Developed a trading and learning (LMS) platform with Next.js and NestJS, including wallet payment integration.",
+    technologies: ["Linux", "Docker", "Nginx", "AWS", "GCP", "GitHub Actions", "Log Analysis", "NestJS", "Next.js", "MySQL"],
   },
   {
     period: "Apr 2025 — Nov 2025",
@@ -53,7 +53,7 @@ const experiences: ExperienceItem[] = [
     logo: "/logos-fortify.jpg",
     logoBg: "#FFFFFF",
     description:
-      "Integrated the Google Ads API with OAuth 2.0 for ad account access and campaign management, including token exchange, token refresh and webhook subscriptions. Built Node.js/Express REST APIs with JWT authentication and role-based access control. Developed mobile UI screens and fixed bugs to improve app stability.",
+      "Integrated the Google Ads API with OAuth 2.0 for ad account access and campaign management, including token exchange, token refresh and webhook subscriptions. Built and maintained the Node.js/Express REST APIs behind frontend features with JWT authentication and role-based access control. Developed mobile UI screens and fixed bugs to improve app stability.",
     technologies: ["React Native", "Node.js", "Express.js", "Google Ads API", "OAuth 2.0", "Webhooks", "JWT"],
   },
   {
@@ -63,7 +63,7 @@ const experiences: ExperienceItem[] = [
     logo: "/logos-360xpert.jpg",
     logoBg: "#181816",
     description:
-      "Debugged and stabilized Deen App, a React Native app with 1M+ users: built the home screen, fixed UI issues across devices and upgraded it to the latest React Native version. Built the E-Invoice app screens and invoice generation flow for iOS and Android.",
+      "Debugged and stabilized Deen App, a React Native app with 1M+ users: resolved critical bugs, fixed UI issues across devices, built the home screen and upgraded it to the latest React Native version. Built the E-Invoice app screens and invoice generation flow for iOS and Android.",
     technologies: ["React Native", "Firebase", "Redux", "React Navigation"],
   },
 ]

@@ -28,9 +28,10 @@ const itemVariants = {
 
 const titles = [
   "Full Stack Software Engineer",
+  "Application Support",
+  "Production Operations",
+  "Linux · Docker · Nginx",
   "React Native Developer",
-  "AI Integrations",
-  "Docker & CI/CD",
 ]
 
 const stats = [
@@ -157,7 +158,7 @@ export function Hero() {
           <TypewriterTitle />
         </div>
         <motion.p className="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed" variants={itemVariants}>
-          I build web and mobile apps end to end: React and React Native on the front, Node.js and NestJS on the back, with AI features and Docker-based deployments. One of my apps is live on the Play Store, and I&apos;ve shipped fixes to an app with 1M+ users.
+          I build web and mobile apps end to end and keep them running in production: deploying on Linux servers with Docker and Nginx, reading logs, debugging APIs and tracing issues down to the database. One of my apps is live on the Play Store, and I&apos;ve shipped fixes to an app with 1M+ users.
         </motion.p>
 
         <motion.div className="flex flex-wrap items-center gap-4 pt-2" variants={itemVariants}>

@@ -61,7 +61,8 @@ export function About() {
           <span className="text-foreground font-medium">GCP</span>, using Nginx and GitHub Actions.
         </motion.p>
         <motion.p variants={itemVariants}>
-          Lately most of my work involves AI: OCR pipelines, text-to-speech, RAG and LLM integrations. I enjoy the hard parts of shipping, like tracking down a crash that only happens in production.
+          A big part of my work is{" "}
+          <span className="text-foreground font-medium">production support</span>: when something breaks on a live app, I check the server and container logs, the API responses and the database records, and fix the root cause instead of patching the symptom. I also work with AI: OCR pipelines, text-to-speech, RAG and LLM integrations.
         </motion.p>
 
         <motion.div variants={itemVariants} className="pt-4">
