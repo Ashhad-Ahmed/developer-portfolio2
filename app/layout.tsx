@@ -9,12 +9,12 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://iamashhad.vercel.app'),
-  title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer | Application Support & Production Operations',
+  title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer | Application Support Engineer',
   description: 'Full Stack Software Engineer who builds and supports production applications: Linux servers, Docker, Nginx, log analysis, API debugging, SQL and CI/CD on AWS and GCP.',
   keywords: ['Ashhad Ahmed Siddiqi', 'Full Stack Developer', 'Software Engineer', 'React Native', 'Next.js', 'NestJS', 'Application Support', 'Production Support', 'Linux', 'SQL', 'Karachi'],
   authors: [{ name: 'Ashhad Ahmed Siddiqi' }],
   openGraph: {
-    title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer | Application Support & Production Operations',
+    title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer | Application Support Engineer',
     description: 'Web, mobile and AI projects, production support experience and CV.',
     url: 'https://iamashhad.vercel.app',
     siteName: 'Ashhad Ahmed Siddiqi',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer | Application Support & Production Operations',
+    title: 'Ashhad Ahmed Siddiqi | Full Stack Software Engineer | Application Support Engineer',
     description: 'Web, mobile and AI projects, experience and CV.',
     images: ['/og-image.jpg'],
   },
