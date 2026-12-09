@@ -28,10 +28,11 @@ const itemVariants = {
 
 const titles = [
   "Full Stack Software Engineer",
+  "React Native Developer",
   "Application Support",
   "Production Operations",
-  "Linux · Docker · Nginx",
-  "React Native Developer",
+  "AI Integrations",
+  "Docker & CI/CD",
 ]
 
 const stats = [
