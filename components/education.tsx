@@ -31,7 +31,7 @@ interface EducationItem {
 
 const educations: EducationItem[] = [
   {
-    period: "2023 — Present",
+    period: "2023 — 2026",
     degree: "BS - Computer Science",
     institution: "University of Karachi (DCS - UBIT)",
     description:

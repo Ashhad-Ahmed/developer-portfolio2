@@ -46,7 +46,7 @@ export function About() {
         <motion.p variants={itemVariants}>
           I&apos;m a{" "}
           <span className="text-foreground font-medium">Full Stack Software Engineer</span>, currently working as a Full Stack Developer at{" "}
-          <span className="text-foreground font-medium">Proxima AI</span>. I&apos;m also a BS Computer Science student at the University of Karachi (UBIT), where I&apos;m a Gold Medalist.
+          <span className="text-foreground font-medium">Proxima AI</span>. I also hold a BS in Computer Science from the University of Karachi (UBIT), where I was a Gold Medalist.
         </motion.p>
         <motion.p variants={itemVariants}>
           I work across the whole product: interfaces in{" "}
