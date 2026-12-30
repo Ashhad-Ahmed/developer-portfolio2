@@ -159,7 +159,7 @@ export function Hero() {
           <TypewriterTitle />
         </div>
         <motion.p className="text-lg md:text-xl text-muted-foreground max-w-2xl leading-relaxed" variants={itemVariants}>
-          I build web and mobile apps end to end and keep them running in production: deploying on Linux servers with Docker and Nginx, reading logs, debugging APIs and tracing issues down to the database. One of my apps is live on the Play Store, and I&apos;ve shipped fixes to an app with 1M+ users.
+          I build web and mobile apps end to end, then deploy and run them in production: Docker and Nginx on Linux servers, AWS and GCP for cloud, and CI/CD with GitHub Actions. When something breaks, I trace it from the logs and APIs down to the database. One of my apps is live on the Play Store, and I&apos;ve shipped fixes to an app with 1M+ users.
         </motion.p>
 
         <motion.div className="flex flex-wrap items-center gap-4 pt-2" variants={itemVariants}>
